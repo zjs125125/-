@@ -1,0 +1,29 @@
+# 运行数据与凭据（切勿入库）
+data/
+auth.json
+*.db
+*.db-shm
+*.db-wal
+
+# 编译产物与发行包
+*.exe
+*.zip
+release/
+release/build/
+release/_tmp/
+__pycache__/
+*.pyc
+*.spec
+
+# 临时脚本、演示脚本与日志
+tools/tmp_*
+tools/gen_demo_screens.py
+*.log
+.DS_Store
+
+# 本地运行配置与 GBK 启动脚本副本（统一以 release_src 中的 UTF-8 源为准）
+deploy/员工端/agent_config.json
+start_server.bat
+agent/start_agent.bat
+deploy/启动控制台.bat
+deploy/放行防火墙(管理员运行).bat
